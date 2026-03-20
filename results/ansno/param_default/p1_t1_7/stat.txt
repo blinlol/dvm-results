@@ -1,0 +1,46 @@
+Processor system=7
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=10 SOURCE=ansno.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.1231 
+Execution time                  0.0000 
+Processors                           7
+Threads amount                       7
+Total time                      0.0003
+Productive time                 0.0000 ( CPU= 0.0000 Sys= 0.0000 I/O= 0.0000 )
+Lost  time                      0.0003 
+   Insufficient parallelism     0.0002 ( User= 0.0000 Sys= 0.0002 )
+   Idle time                    0.0000
+Load imbalance                  0.0000
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.0000     5     0.0000     2     0.0000 
+Sys.insufficient par.       0.0000     2     0.0000     5     0.0000 
+Idle time                   0.0000     5     0.0000     2     0.0000 
+Load imbalance              0.0000     5     0.0000     2     0.0000 
+Execution time              0.0000     2     0.0000     5     0.0000 
+Sys. CPU time               0.0000     2     0.0000     5     0.0000 
+Processors                       7     1          7     7          7 
+--- The execution characteristics --- 
+                                1          2          3          4          5          6          7 
+Lost time                  0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Sys.insufficient par.      0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Idle time                  0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Load imbalance             0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Execution time             0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Sys. CPU time              0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Processors                      7          7          7          7          7          7          7 
+
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.643165
+mic.dvm-system.org(2) 0.643165
+mic.dvm-system.org(3) 0.643207
+mic.dvm-system.org(4) 0.643045
+mic.dvm-system.org(5) 0.643006
+mic.dvm-system.org(6) 0.643270
+mic.dvm-system.org(7) 0.643286
+min - mic.dvm-system.org(5) 0.643006; max - mic.dvm-system.org(7) 0.643286; mid - 0.643163

@@ -1,0 +1,70 @@
+Processor system=1
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=8 SOURCE=red1111.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      1.0000 
+Execution time                  0.0595 
+Processors                           1
+Threads amount                      15
+Total time                      0.0595
+Productive time                 0.0595 ( CPU= 0.0592 Sys= 0.0001 I/O= 0.0002 )
+Overlap                         0.0000
+Productive time GPU             0.0010
+Lost time GPU                   0.0005
+                  Nop    Overlap 
+I/O                 3     0.0000 
+Reduction           1     0.0000 
+Remote access       3     0.0000 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Overlap                     0.0000     1     0.0000     1     0.0000 
+Execution time              0.0595     1     0.0595     1     0.0595 
+User CPU time               0.0592     1     0.0592     1     0.0592 
+Sys. CPU time               0.0001     1     0.0001     1     0.0001 
+I/O time                    0.0002     1     0.0002     1     0.0002 
+Productive time GPU         0.0010     1     0.0010     1     0.0010 
+Lost time GPU               0.0005     1     0.0005     1     0.0005 
+Processors                       1     1          1     1          1 
+                       Overlap  
+Remote access   Tmin    0.0000     1 
+Remote access   Tmax    0.0000     1 
+Remote access   Tmid    0.0000       
+--- The execution characteristics --- 
+                                1 
+Overlap                    0.0000 
+Execution time             0.0595 
+User CPU time              0.0592 
+Sys. CPU time              0.0001 
+I/O time                   0.0002 
+Productive time GPU        0.0010 
+Lost time GPU              0.0005 
+Processors                      1 
+           Overlap                
+Remote access              0.0000 
+
+
+--- The GPU characteristics --- 
+ ┌───────────────┐
+ │ Proc: #1      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Region IN] Copy CPU to GPU              1           64B           64B           64B           64B       0.0007s             - │
+   │ Loop execution                           1        0.0002        0.0002        0.0002        0.0002       0.0002s             - │
+   │ Reduction                                1        0.0000        0.0000        0.0000        0.0000             -       0.0000s │
+   │ Page lock host memory                    4        0.0001        0.0002        0.0005        0.0001             -       0.0005s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0010s                                                                                                   │
+   │ Lost time      :     0.0005s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.645885
+min - mic.dvm-system.org(1) 0.645885; max - mic.dvm-system.org(1) 0.645885; mid - 0.645885

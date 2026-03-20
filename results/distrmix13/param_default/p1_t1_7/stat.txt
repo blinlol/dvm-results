@@ -1,0 +1,68 @@
+Processor system=7
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=9 SOURCE=distrmix13.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.1281 
+Execution time                  0.1191 
+Processors                           7
+Threads amount                       7
+Total time                      0.8334
+Productive time                 0.1067 ( CPU= 0.1065 Sys= 0.0000 I/O= 0.0001 )
+Lost  time                      0.7266 
+   Insufficient parallelism     0.6403 ( User= 0.6392 Sys= 0.0011 )
+   Idle time                    0.0863
+Load imbalance                  0.0125
+Synchronization                 0.0062
+Time variation                  0.0123
+                  Nop    Synchro  Variation 
+I/O                 2     0.0062     0.0123 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.1020     2     0.1072     5     0.1038 
+User insufficient par.      0.0710     5     0.1020     2     0.0913 
+Sys.insufficient par.       0.0000     5     0.0009     1     0.0002 
+Idle time                   0.0000     2     0.0362     5     0.0123 
+Synchronization             0.0000     1     0.0010     6     0.0009 
+Variation                   0.0000     1     0.0021     6     0.0018 
+Load imbalance              0.0000     2     0.0052     5     0.0018 
+Execution time              0.0828     5     0.1191     2     0.1067 
+User CPU time               0.0118     5     0.0170     2     0.0152 
+Sys. CPU time               0.0000     5     0.0000     4     0.0000 
+I/O time                    0.0000     3     0.0001     1     0.0000 
+Processors                       7     1          7     7          7 
+                       Synchro        Variation  
+I/O             Tmin    0.0000     1     0.0000     1 
+I/O             Tmax    0.0010     6     0.0021     6 
+I/O             Tmid    0.0009           0.0018       
+--- The execution characteristics --- 
+                                1          2          3          4          5          6          7 
+Lost time                  0.1040     0.1020     0.1036     0.1033     0.1072     0.1031     0.1034 
+User insufficient par.     0.0897     0.1020     0.0925     0.0947     0.0710     0.0958     0.0936 
+Sys.insufficient par.      0.0009     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Idle time                  0.0134     0.0000     0.0111     0.0085     0.0362     0.0072     0.0098 
+Synchronization            0.0000     0.0010     0.0010     0.0010     0.0010     0.0010     0.0010 
+Variation                  0.0000     0.0021     0.0020     0.0020     0.0020     0.0021     0.0021 
+Load imbalance             0.0021     0.0000     0.0016     0.0012     0.0052     0.0010     0.0014 
+Execution time             0.1057     0.1191     0.1080     0.1105     0.0828     0.1118     0.1092 
+User CPU time              0.0149     0.0170     0.0154     0.0158     0.0118     0.0160     0.0156 
+Sys. CPU time              0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+I/O time                   0.0001     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Processors                      7          7          7          7          7          7          7 
+           Synchronization        
+I/O                        0.0000     0.0010     0.0010     0.0010     0.0010     0.0010     0.0010 
+           Variation              
+I/O                        0.0000     0.0021     0.0020     0.0020     0.0020     0.0021     0.0021 
+
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.645284
+mic.dvm-system.org(2) 0.643076
+mic.dvm-system.org(3) 0.643146
+mic.dvm-system.org(4) 0.643078
+mic.dvm-system.org(5) 0.643084
+mic.dvm-system.org(6) 0.643133
+mic.dvm-system.org(7) 0.643239
+min - mic.dvm-system.org(2) 0.643076; max - mic.dvm-system.org(1) 0.645284; mid - 0.643434

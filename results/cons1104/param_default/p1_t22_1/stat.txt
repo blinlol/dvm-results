@@ -1,0 +1,82 @@
+Processor system=1
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=6 SOURCE=cons1104.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.9999 
+Execution time                  0.1407 
+Processors                           1
+Threads amount                      22
+Total time                      0.1407
+Productive time                 0.1407 ( CPU= 0.1402 Sys= 0.0003 I/O= 0.0002 )
+Lost  time                      0.0000 
+   Communication                0.0000 ( Real_sync= 0.0000 Starts= 0.0000 )
+Overlap                         0.0000
+Productive time GPU             0.0244
+Lost time GPU                   0.0381
+                  Nop   Communic    Overlap 
+I/O                 3     0.0000     0.0000 
+Reduction           1     0.0000     0.0000 
+Remote access       4     0.0000     0.0000 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.0000     1     0.0000     1     0.0000 
+Communication               0.0000     1     0.0000     1     0.0000 
+Overlap                     0.0000     1     0.0000     1     0.0000 
+Execution time              0.1407     1     0.1407     1     0.1407 
+User CPU time               0.1402     1     0.1402     1     0.1402 
+Sys. CPU time               0.0003     1     0.0003     1     0.0003 
+I/O time                    0.0002     1     0.0002     1     0.0002 
+Productive time GPU         0.0244     1     0.0244     1     0.0244 
+Lost time GPU               0.0381     1     0.0381     1     0.0381 
+Processors                       1     1          1     1          1 
+                      Communic          Overlap  
+Reduction       Tmin    0.0000     1     0.0000     1 
+Reduction       Tmax    0.0000     1     0.0000     1 
+Reduction       Tmid    0.0000           0.0000       
+Remote access   Tmin    0.0000     1     0.0000     1 
+Remote access   Tmax    0.0000     1     0.0000     1 
+Remote access   Tmid    0.0000           0.0000       
+--- The execution characteristics --- 
+                                1 
+Lost time                  0.0000 
+Communication              0.0000 
+Overlap                    0.0000 
+Execution time             0.1407 
+User CPU time              0.1402 
+Sys. CPU time              0.0003 
+I/O time                   0.0002 
+Productive time GPU        0.0244 
+Lost time GPU              0.0381 
+Processors                      1 
+           Communication          
+Reduction                  0.0000 
+           Overlap                
+Reduction                  0.0000 
+Remote access              0.0000 
+
+
+--- The GPU characteristics --- 
+ ┌───────────────┐
+ │ Proc: #1      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Region IN] Copy CPU to GPU              2       91.517M       91.517M      183.034M       91.517M       0.0169s             - │
+   │ GET_ACTUAL                               1       91.517M       91.517M       91.517M       91.517M       0.0073s             - │
+   │ Loop execution                           2        0.0000        0.0002        0.0002        0.0001       0.0002s             - │
+   │ Page lock host memory                    6        0.0001        0.0167        0.0381        0.0064             -       0.0381s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0244s                                                                                                   │
+   │ Lost time      :     0.0381s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.590353
+min - mic.dvm-system.org(1) 0.590353; max - mic.dvm-system.org(1) 0.590353; mid - 0.590353

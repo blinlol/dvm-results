@@ -1,0 +1,121 @@
+Processor system=2
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=8 SOURCE=sha1105.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.4330 
+Execution time                  0.0651 
+Processors                           2
+Threads amount                      14
+Total time                      0.1301
+Productive time                 0.0563 ( CPU= 0.0561 Sys= 0.0002 I/O= 0.0001 )
+Lost  time                      0.0738 
+   Insufficient parallelism     0.0562 ( User= 0.0560 Sys= 0.0002 )
+   Communication                0.0003 ( Real_sync= 0.0000 Starts= 0.0000 )
+   Idle time                    0.0173
+Load imbalance                  0.0088
+Synchronization                 0.0004
+Time variation                  0.0004
+Overlap                         0.0000
+Lost time GPU                   0.0044
+                  Nop   Communic    Synchro  Variation    Overlap 
+I/O                 3     0.0000     0.0002     0.0003     0.0000 
+Reduction           1     0.0000     0.0000     0.0000     0.0000 
+Shadow              1     0.0003     0.0002     0.0000     0.0000 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.0325     2     0.0413     1     0.0369 
+User insufficient par.      0.0235     1     0.0324     2     0.0280 
+Sys.insufficient par.       0.0001     2     0.0002     1     0.0001 
+Idle time                   0.0000     2     0.0173     1     0.0086 
+Communication               0.0001     2     0.0003     1     0.0002 
+Synchronization             0.0000     2     0.0004     1     0.0002 
+Variation                   0.0002     2     0.0002     1     0.0002 
+Overlap                     0.0000     1     0.0000     2     0.0000 
+Load imbalance              0.0000     2     0.0088     1     0.0044 
+Execution time              0.0478     1     0.0651     2     0.0564 
+User CPU time               0.0236     1     0.0325     2     0.0280 
+Sys. CPU time               0.0001     2     0.0001     1     0.0001 
+I/O time                    0.0000     2     0.0001     1     0.0000 
+Lost time GPU               0.0018     1     0.0025     2     0.0022 
+Processors                       2     1          2     2          2 
+                      Communic          Synchro        Variation          Overlap  
+I/O             Tmin    0.0000     1     0.0000     2     0.0002     1     0.0000     1 
+I/O             Tmax    0.0000     2     0.0002     1     0.0002     2     0.0000     2 
+I/O             Tmid    0.0000           0.0001           0.0002           0.0000       
+Reduction       Tmin    0.0000     1     0.0000     1     0.0000     1     0.0000     2 
+Reduction       Tmax    0.0000     2     0.0000     2     0.0000     2     0.0000     1 
+Reduction       Tmid    0.0000           0.0000           0.0000           0.0000       
+Shadow          Tmin    0.0000     2     0.0000     2     0.0000     2     0.0000     1 
+Shadow          Tmax    0.0002     1     0.0002     1     0.0000     1     0.0000     2 
+Shadow          Tmid    0.0001           0.0001           0.0000           0.0000       
+--- The execution characteristics --- 
+                                1          2 
+Lost time                  0.0413     0.0325 
+User insufficient par.     0.0235     0.0324 
+Sys.insufficient par.      0.0002     0.0001 
+Idle time                  0.0173     0.0000 
+Communication              0.0003     0.0001 
+Synchronization            0.0004     0.0000 
+Variation                  0.0002     0.0002 
+Overlap                    0.0000     0.0000 
+Load imbalance             0.0088     0.0000 
+Execution time             0.0478     0.0651 
+User CPU time              0.0236     0.0325 
+Sys. CPU time              0.0001     0.0001 
+I/O time                   0.0001     0.0000 
+Lost time GPU              0.0018     0.0025 
+Processors                      2          2 
+           Communication          
+Reduction                  0.0000     0.0000 
+Shadow                     0.0002     0.0000 
+           Synchronization        
+I/O                        0.0002     0.0000 
+Reduction                  0.0000     0.0000 
+Shadow                     0.0002     0.0000 
+           Variation              
+I/O                        0.0002     0.0002 
+Reduction                  0.0000     0.0000 
+Shadow                     0.0000     0.0000 
+           Overlap                
+Reduction                  0.0000     0.0000 
+Shadow                     0.0000     0.0000 
+
+
+--- The GPU characteristics --- 
+ ┌───────────────┐
+ │ Proc: #1      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Page lock host memory                   16        0.0001        0.0002        0.0018        0.0001             -       0.0018s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0000s                                                                                                   │
+   │ Lost time      :     0.0018s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+ ┌───────────────┐
+ │ Proc: #2      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #2 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Page lock host memory                   16        0.0001        0.0003        0.0025        0.0002             -       0.0025s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0000s                                                                                                   │
+   │ Lost time      :     0.0025s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.644312
+mic.dvm-system.org(2) 0.642937
+min - mic.dvm-system.org(2) 0.642937; max - mic.dvm-system.org(1) 0.644312; mid - 0.643624

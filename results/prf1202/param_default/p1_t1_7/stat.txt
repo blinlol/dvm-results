@@ -1,0 +1,79 @@
+Processor system=7
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=5 SOURCE=prf1202.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.1259 
+Execution time                  0.1250 
+Processors                           7
+Threads amount                       7
+Total time                      0.8749
+Productive time                 0.1101 ( CPU= 0.1100 Sys= 0.0001 I/O= 0.0000 )
+Lost  time                      0.7648 
+   Insufficient parallelism     0.6607 ( User= 0.6597 Sys= 0.0010 )
+   Idle time                    0.1041
+Load imbalance                  0.0149
+Synchronization                 0.0081
+Time variation                  0.0090
+Overlap                         0.0000
+                  Nop    Synchro  Variation    Overlap 
+I/O                 3     0.0022     0.0031     0.0000 
+Remote access      27     0.0059     0.0059     0.0000 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.1071     2     0.1128     5     0.1093 
+User insufficient par.      0.0733     5     0.1070     2     0.0942 
+Sys.insufficient par.       0.0001     2     0.0003     1     0.0001 
+Idle time                   0.0000     2     0.0394     5     0.0149 
+Synchronization             0.0000     1     0.0014     2     0.0012 
+Variation                   0.0000     1     0.0016     2     0.0013 
+Overlap                     0.0000     2     0.0000     1     0.0000 
+Load imbalance              0.0000     2     0.0056     5     0.0021 
+Execution time              0.0856     5     0.1250     2     0.1101 
+User CPU time               0.0122     5     0.0178     2     0.0157 
+Sys. CPU time               0.0000     2     0.0000     1     0.0000 
+I/O time                    0.0000     2     0.0000     1     0.0000 
+Processors                       7     1          7     7          7 
+                       Synchro        Variation          Overlap  
+I/O             Tmin    0.0000     1     0.0000     1     0.0000     1 
+I/O             Tmax    0.0004     2     0.0005     2     0.0000     7 
+I/O             Tmid    0.0003           0.0004           0.0000       
+Remote access   Tmin    0.0000     1     0.0000     1     0.0000     2 
+Remote access   Tmax    0.0010     6     0.0010     6     0.0000     1 
+Remote access   Tmid    0.0008           0.0008           0.0000       
+--- The execution characteristics --- 
+                                1          2          3          4          5          6          7 
+Lost time                  0.1097     0.1071     0.1105     0.1075     0.1128     0.1073     0.1098 
+User insufficient par.     0.0917     0.1070     0.0866     0.1045     0.0733     0.1059     0.0907 
+Sys.insufficient par.      0.0003     0.0001     0.0001     0.0001     0.0001     0.0001     0.0001 
+Idle time                  0.0177     0.0000     0.0238     0.0029     0.0394     0.0013     0.0190 
+Synchronization            0.0000     0.0014     0.0014     0.0012     0.0014     0.0014     0.0014 
+Variation                  0.0000     0.0016     0.0015     0.0013     0.0015     0.0016     0.0015 
+Overlap                    0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Load imbalance             0.0026     0.0000     0.0034     0.0004     0.0056     0.0002     0.0027 
+Execution time             0.1073     0.1250     0.1012     0.1221     0.0856     0.1237     0.1060 
+User CPU time              0.0153     0.0178     0.0144     0.0174     0.0122     0.0176     0.0151 
+Sys. CPU time              0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+I/O time                   0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+Processors                      7          7          7          7          7          7          7 
+           Synchronization        
+I/O                        0.0000     0.0004     0.0004     0.0003     0.0004     0.0004     0.0004 
+Remote access              0.0000     0.0010     0.0010     0.0009     0.0010     0.0010     0.0010 
+           Variation              
+I/O                        0.0000     0.0005     0.0005     0.0004     0.0005     0.0005     0.0005 
+Remote access              0.0000     0.0010     0.0010     0.0009     0.0010     0.0010     0.0010 
+           Overlap                
+Remote access              0.0000     0.0000     0.0000     0.0000     0.0000     0.0000     0.0000 
+
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.645045
+mic.dvm-system.org(2) 0.643474
+mic.dvm-system.org(3) 0.643756
+mic.dvm-system.org(4) 0.643192
+mic.dvm-system.org(5) 0.645710
+mic.dvm-system.org(6) 0.646100
+mic.dvm-system.org(7) 0.643178
+min - mic.dvm-system.org(7) 0.643178; max - mic.dvm-system.org(6) 0.646100; mid - 0.644351

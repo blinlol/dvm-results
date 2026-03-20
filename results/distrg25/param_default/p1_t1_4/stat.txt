@@ -1,0 +1,65 @@
+Processor system=4
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=12 SOURCE=distrg25.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.2087 
+Execution time                  0.0803 
+Processors                           4
+Threads amount                       4
+Total time                      0.3210
+Productive time                 0.0670 ( CPU= 0.0669 Sys= 0.0000 I/O= 0.0000 )
+Lost  time                      0.2540 
+   Insufficient parallelism     0.2010 ( User= 0.2008 Sys= 0.0002 )
+   Idle time                    0.0530
+Load imbalance                  0.0133
+Synchronization                 0.0003
+Time variation                  0.0007
+                  Nop    Synchro  Variation 
+I/O                 2     0.0003     0.0007 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.0602     4     0.0668     1     0.0635 
+User insufficient par.      0.0402     1     0.0602     4     0.0502 
+Sys.insufficient par.       0.0000     3     0.0001     1     0.0001 
+Idle time                   0.0000     4     0.0265     1     0.0133 
+Synchronization             0.0000     1     0.0001     3     0.0001 
+Variation                   0.0000     1     0.0002     3     0.0002 
+Load imbalance              0.0000     4     0.0067     1     0.0033 
+Execution time              0.0537     1     0.0803     4     0.0670 
+User CPU time               0.0134     1     0.0201     4     0.0167 
+Sys. CPU time               0.0000     1     0.0000     2     0.0000 
+I/O time                    0.0000     3     0.0000     1     0.0000 
+Processors                       4     1          4     4          4 
+                       Synchro        Variation  
+I/O             Tmin    0.0000     1     0.0000     1 
+I/O             Tmax    0.0001     3     0.0002     3 
+I/O             Tmid    0.0001           0.0002       
+--- The execution characteristics --- 
+                                1          2          3          4 
+Lost time                  0.0668     0.0605     0.0665     0.0602 
+User insufficient par.     0.0402     0.0592     0.0413     0.0602 
+Sys.insufficient par.      0.0001     0.0000     0.0000     0.0000 
+Idle time                  0.0265     0.0013     0.0252     0.0000 
+Synchronization            0.0000     0.0001     0.0001     0.0001 
+Variation                  0.0000     0.0002     0.0002     0.0002 
+Load imbalance             0.0067     0.0003     0.0063     0.0000 
+Execution time             0.0537     0.0790     0.0551     0.0803 
+User CPU time              0.0134     0.0197     0.0138     0.0201 
+Sys. CPU time              0.0000     0.0000     0.0000     0.0000 
+I/O time                   0.0000     0.0000     0.0000     0.0000 
+Processors                      4          4          4          4 
+           Synchronization        
+I/O                        0.0000     0.0001     0.0001     0.0001 
+           Variation              
+I/O                        0.0000     0.0002     0.0002     0.0002 
+
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.643066
+mic.dvm-system.org(2) 0.642855
+mic.dvm-system.org(3) 0.643416
+mic.dvm-system.org(4) 0.643117
+min - mic.dvm-system.org(2) 0.642855; max - mic.dvm-system.org(3) 0.643416; mid - 0.643114

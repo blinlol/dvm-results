@@ -1,0 +1,58 @@
+Processor system=1
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=6 SOURCE=distrw25.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      1.0000 
+Execution time                  0.0002 
+Processors                           1
+Threads amount                      13
+Total time                      0.0002
+Productive time                 0.0002 ( CPU= 0.0000 Sys= 0.0001 I/O= 0.0001 )
+Productive time GPU             0.0009
+Lost time GPU                   0.0003
+                  Nop 
+I/O                 1 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Execution time              0.0002     1     0.0002     1     0.0002 
+Sys. CPU time               0.0001     1     0.0001     1     0.0001 
+I/O time                    0.0001     1     0.0001     1     0.0001 
+Productive time GPU         0.0009     1     0.0009     1     0.0009 
+Lost time GPU               0.0003     1     0.0003     1     0.0003 
+Processors                       1     1          1     1          1 
+               
+--- The execution characteristics --- 
+                                1 
+Execution time             0.0002 
+Sys. CPU time              0.0001 
+I/O time                   0.0001 
+Productive time GPU        0.0009 
+Lost time GPU              0.0003 
+Processors                      1 
+
+
+--- The GPU characteristics --- 
+ ┌───────────────┐
+ │ Proc: #1      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Redistribution] Copy GPU to CPU         1          256B          256B          256B          256B             -       0.0000s │
+   │ [Region IN] Copy CPU to GPU              1          256B          256B          256B          256B       0.0008s             - │
+   │ Loop execution                           1        0.0002        0.0002        0.0002        0.0002       0.0002s             - │
+   │ Page lock host memory                    2        0.0001        0.0002        0.0003        0.0001             -       0.0003s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0009s                                                                                                   │
+   │ Lost time      :     0.0003s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.650120
+min - mic.dvm-system.org(1) 0.650120; max - mic.dvm-system.org(1) 0.650120; mid - 0.650120

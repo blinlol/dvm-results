@@ -1,0 +1,159 @@
+Processor system=3
+Statistics has been accumulated on DVM-system version 5.0, platform MIC
+Analyzer is executing on DVM-system version 5.0, platform MIC
+-------------------------------------------------------------------------
+INTERVAL ( NLINE=7 SOURCE=acr2201.f ) LEVEL=0  EXE_COUNT=1
+--- The main characteristics --- 
+Parallelization efficiency      0.3589 
+Execution time                  0.1083 
+Processors                           3
+Threads amount                      27
+Total time                      0.3248
+Productive time                 0.1166 ( CPU= 0.1095 Sys= 0.0070 I/O= 0.0001 )
+Lost  time                      0.2082 
+   Insufficient parallelism     0.1801 ( User= 0.1659 Sys= 0.0142 )
+   Communication                0.0243 ( Real_sync= 0.0000 Starts= 0.0000 )
+   Idle time                    0.0038
+Load imbalance                  0.0360
+Synchronization                 0.0698
+Time variation                  0.0566
+Overlap                         0.0004
+Productive time GPU             0.0202
+Lost time GPU                   0.0061
+                  Nop   Communic    Synchro  Variation    Overlap 
+I/O                 3     0.0000     0.0002     0.0005     0.0000 
+Reduction           3     0.0017     0.0000     0.0000     0.0000 
+Shadow              7     0.0153     0.0695     0.0560     0.0004 
+--- The comparative characteristics --- 
+                              Tmin N proc      Tmax N proc      Tmid
+Lost time                   0.0574     3     0.0793     2     0.0694 
+User insufficient par.      0.0543     1     0.0565     3     0.0553 
+Sys.insufficient par.       0.0002     3     0.0138     1     0.0047 
+Idle time                   0.0000     3     0.0026     1     0.0013 
+Communication               0.0008     3     0.0227     2     0.0081 
+Synchronization             0.0001     3     0.0480     1     0.0233 
+Variation                   0.0003     3     0.0483     1     0.0189 
+Overlap                     0.0000     1     0.0003     3     0.0001 
+Load imbalance              0.0000     3     0.0219     2     0.0120 
+Execution time              0.1057     1     0.1083     3     0.1070 
+User CPU time               0.0288     2     0.0507     3     0.0365 
+Sys. CPU time               0.0001     3     0.0068     1     0.0023 
+I/O time                    0.0000     3     0.0001     1     0.0000 
+Productive time GPU         0.0015     2     0.0155     3     0.0067 
+Lost time GPU               0.0019     1     0.0022     3     0.0020 
+Processors                       3     1          3     3          3 
+                      Communic          Synchro        Variation          Overlap  
+I/O             Tmin    0.0000     1     0.0000     2     0.0001     1     0.0000     1 
+I/O             Tmax    0.0000     3     0.0001     3     0.0003     3     0.0000     3 
+I/O             Tmid    0.0000           0.0001           0.0002           0.0000       
+Reduction       Tmin    0.0000     3     0.0000     3     0.0000     3     0.0000     2 
+Reduction       Tmax    0.0009     2     0.0000     2     0.0000     2     0.0000     3 
+Reduction       Tmid    0.0006           0.0000           0.0000           0.0000       
+Shadow          Tmin    0.0001     1     0.0000     3     0.0000     3     0.0000     1 
+Shadow          Tmax    0.0145     2     0.0479     1     0.0482     1     0.0002     3 
+Shadow          Tmid    0.0051           0.0232           0.0187           0.0001       
+--- The execution characteristics --- 
+                                1          2          3 
+Lost time                  0.0715     0.0793     0.0574 
+User insufficient par.     0.0543     0.0551     0.0565 
+Sys.insufficient par.      0.0138     0.0002     0.0002 
+Idle time                  0.0026     0.0013     0.0000 
+Communication              0.0009     0.0227     0.0008 
+Synchronization            0.0480     0.0217     0.0001 
+Variation                  0.0483     0.0080     0.0003 
+Overlap                    0.0000     0.0002     0.0003 
+Load imbalance             0.0141     0.0219     0.0000 
+Execution time             0.1057     0.1070     0.1083 
+User CPU time              0.0299     0.0288     0.0507 
+Sys. CPU time              0.0068     0.0001     0.0001 
+I/O time                   0.0001     0.0000     0.0000 
+Productive time GPU        0.0032     0.0015     0.0155 
+Lost time GPU              0.0019     0.0020     0.0022 
+Processors                      3          3          3 
+           Communication          
+Reduction                  0.0008     0.0009     0.0000 
+Shadow                     0.0001     0.0145     0.0007 
+           Synchronization        
+I/O                        0.0001     0.0000     0.0001 
+Reduction                  0.0000     0.0000     0.0000 
+Shadow                     0.0479     0.0217     0.0000 
+           Variation              
+I/O                        0.0001     0.0001     0.0003 
+Reduction                  0.0000     0.0000     0.0000 
+Shadow                     0.0482     0.0078     0.0000 
+           Overlap                
+Reduction                  0.0000     0.0000     0.0000 
+Shadow                     0.0000     0.0002     0.0002 
+
+
+--- The GPU characteristics --- 
+ ┌───────────────┐
+ │ Proc: #1      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Across] Copy GPU to CPU                 5           16B           64B          208B           41B             -       0.0004s │
+   │ [Shadow] Copy CPU to GPU                 3           64B           64B          192B           64B             -       0.0003s │
+   │ [Region IN] Copy CPU to GPU              3        1.000K        1.000K        3.000K        1.000K       0.0012s             - │
+   │ Loop execution                          10        0.0001        0.0004        0.0020        0.0002       0.0020s             - │
+   │ Reduction                                6        0.0000        0.0001        0.0003        0.0000             -       0.0003s │
+   │ Page lock host memory                    6        0.0001        0.0002        0.0010        0.0002             -       0.0010s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0032s                                                                                                   │
+   │ Lost time      :     0.0019s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+ ┌───────────────┐
+ │ Proc: #2      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #2 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Across] Copy GPU to CPU                 5           16B           64B          208B           41B             -       0.0001s │
+   │ [Across] Copy CPU to GPU                 4           32B           64B          192B           48B             -       0.0001s │
+   │ [Shadow] Copy GPU to CPU                 3           64B           64B          192B           64B             -       0.0001s │
+   │ [Shadow] Copy CPU to GPU                 6           64B           64B          384B           64B             -       0.0001s │
+   │ [Region IN] Copy CPU to GPU              3        1.000K        1.000K        3.000K        1.000K       0.0008s             - │
+   │ Loop execution                          10        0.0000        0.0002        0.0008        0.0001       0.0008s             - │
+   │ Reduction                                6        0.0000        0.0000        0.0001        0.0000             -       0.0001s │
+   │ Page lock host memory                    6        0.0001        0.0004        0.0017        0.0003             -       0.0017s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0015s                                                                                                   │
+   │ Lost time      :     0.0020s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+ ┌───────────────┐
+ │ Proc: #3      │
+ └─────┬─────────┘
+       │
+   ┌───┴─────────────────────────────────┐
+   │ GPU #1 (NVIDIA GeForce GTX 1660 Ti) │
+   ├─────────────────────────────────────┴──────────────────────────────────────────────────────────────────────────────────────────┐
+   │                                          #           Min           Max           Sum       Average    Productive          Lost │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ [Across] Copy GPU to CPU                 1           24B           24B           24B           24B             -       0.0000s │
+   │ [Across] Copy CPU to GPU                 4           32B           64B          192B           48B             -       0.0003s │
+   │ [Shadow] Copy GPU to CPU                 3           64B           64B          192B           64B             -       0.0003s │
+   │ [Shadow] Copy CPU to GPU                 3           64B           64B          192B           64B             -       0.0003s │
+   │ [Region IN] Copy CPU to GPU              3        1.000K        1.000K        3.000K        1.000K       0.0014s             - │
+   │ Loop execution                          10        0.0001        0.0130        0.0142        0.0014       0.0142s             - │
+   │ Reduction                                6        0.0000        0.0000        0.0002        0.0000             -       0.0002s │
+   │ Page lock host memory                    6        0.0001        0.0002        0.0010        0.0002             -       0.0010s │
+   ├────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+   │ Productive time:     0.0155s                                                                                                   │
+   │ Lost time      :     0.0022s                                                                                                   │
+   └────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+-------------------------------------------------------------------------
+Name (number) and performance time of processors
+mic.dvm-system.org(1) 0.639361
+mic.dvm-system.org(2) 0.639398
+mic.dvm-system.org(3) 0.639716
+min - mic.dvm-system.org(1) 0.639361; max - mic.dvm-system.org(3) 0.639716; mid - 0.639492
